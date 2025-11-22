@@ -22,8 +22,8 @@ export default function Play({ setActiveMenu }) {
     { name: "Mayoi Hachikuji", id: "22052" },
     { name: "Kanbaru Suruga", id: "22054" },
     { name: "Sengoku Nadeko", id: "22050" },
-    { name: "Araragi Karen", id: "24194" },
-    { name: "Ononoki Yotsgui", id: "57499"}
+    { name: "Oshino Ougi", id: "90393" },
+    { name: "Ononoki Yotsgui", id: "57499" }
   ];
   
   useEffect (() => {
