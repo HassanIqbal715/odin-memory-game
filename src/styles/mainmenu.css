@@ -1,0 +1,94 @@
+.main-menu {
+  width: 100%;
+  height: 100vh;
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  position: absolute;
+}
+
+.menu-body {
+  transition: 0.3s ease transform;
+}
+
+.menu-title {
+  font-weight: 100;
+  font-family: "title-font";
+  font-size: 5rem;
+  margin: 0;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  color: white;
+}
+
+.menu-title-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+  background-color: #FFAEC9;
+  width: 540px;
+  height: 200px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 25px;
+}
+
+/* menu button */
+.menu-buttons-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 64px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 320px;
+}
+
+.menu-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 320px;
+  height: 64px;
+  background-color: white;
+  border: solid 5px #FFAEC9;
+  border-radius: 8px;
+  color: #FFAEC9;
+  font-size: 32px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease color, 0.3s ease background;
+}
+
+.menu-button-heart {
+  width: 75px;
+  position: absolute;
+}
+
+.menu-button-heartL {
+  margin-left: -310px;
+  margin-top: -50px;
+  transform: rotate(-45deg);
+}
+
+.menu-button-heartR {
+  margin-left: 310px;
+  margin-top: -50px;
+  transform: rotate(45deg);
+}
+
+.menu-button:focus {
+  outline: none;
+}
+
+.menu-button:hover {
+  background-color: #FFAEC9;
+  color: white;
+}
